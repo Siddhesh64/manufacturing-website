@@ -1,6 +1,7 @@
 # 🏭 Manufacturing Output Predictor - Web Interface (Frontend)
 
 **🌐 Live Web Application:** [https://manufacturing-website-mf8u.onrender.com/](https://manufacturing-website-mf8u.onrender.com/)
+
 **⚙️ Live Backend API:** [https://manufacturing-api-am66.onrender.com/docs](https://manufacturing-api-am66.onrender.com/docs)
 
 ## 📌 Project Overview
